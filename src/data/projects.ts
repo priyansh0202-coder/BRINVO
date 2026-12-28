@@ -66,7 +66,7 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt:
       "Akanksha Mehendi Artist website hero and product showcase displaying courses, bridal mehendi products, and enquiry options",
     ctaLabel: "View Project",
-    href: "#contact",
+    href: "https://akankshamehandiartist.com/",
   },
   {
     id: "interior-business-website",
